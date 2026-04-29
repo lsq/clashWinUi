@@ -1,0 +1,3 @@
+allowBuilds:
+  '@bratel/webcrack': true
+  isolated-vm: true
